@@ -39,7 +39,7 @@ jobs:
       ISSUE: ${{ github.event.issue.number || inputs.issue }}
       EVENT: ${{ github.event_name }}
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
         with:
           sparse-checkout: .github/agent-test-reply.md
           sparse-checkout-cone-mode: false

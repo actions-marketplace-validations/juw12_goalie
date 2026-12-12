@@ -46,7 +46,7 @@ jobs:
     env:
       MODEL: ${{ matrix.model }}
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
@@ -198,7 +198,7 @@ jobs:
           - { name: first half, slug: hosted-a, only: "PB104,PB204,PB205,PB305,PB306,PB307,PB308" }
           - { name: second half, slug: hosted-b, only: "PB309,PB403,PB404,PB605,PB606,PB607" }
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
